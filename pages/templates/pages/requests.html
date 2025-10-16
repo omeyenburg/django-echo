@@ -1,0 +1,13 @@
+<h1>Requests</h1>
+
+<a href="/">Back</a>
+<form action="#" method="GET">
+ <input type="submit" class="btn" value="Reset" name="resetbtn">
+</form>
+
+{% comment %} Show list of requests {% endcomment %}
+<code>
+{% for request in requests %}
+{{ request }}<br>
+{% endfor %}
+</code>
